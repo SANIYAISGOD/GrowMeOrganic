@@ -1,4 +1,3 @@
-import React from 'react';
 import ArtworksTable from './components/ArtworksTable';
 
 // Import PrimeReact CSS files
